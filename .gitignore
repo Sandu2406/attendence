@@ -8,7 +8,7 @@ __pycache__/
 *.pyd
 
 # Virtual environments
-venv/
+venv/s
 .env/
 
 # Build output
